@@ -14,6 +14,8 @@
 
 
 NIVELES
+
+
 •	Interfaz gráfica de la nave antes de iniciar los niveles(1,2 y 3). Aquí se realiza un conteo para evitar que el juego inicie de manera inesperada y sea más agradable para el jugador
 
 
@@ -64,6 +66,10 @@ NIVELES
 
 
 PANTALLAS AUXILIARES
+
+
+
+
 •	Pantalla de mejores puntajes. En esta pantalla se muestran los 7 mejores puntajes
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/R7.png)
 
