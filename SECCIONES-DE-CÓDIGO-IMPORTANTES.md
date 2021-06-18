@@ -19,6 +19,12 @@ Finalmente, mediante el atributo self.vida_restante, se va a lograr determinar c
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/3.png)
 
 
+
+
+
+
+
+
 FUNCIONAMIENTO DE LOS PROYECTILES
 
 
@@ -26,6 +32,11 @@ Antes de explicar el funcionamiento de los proyectiles se tiene que explicar la 
 Primeramente, se definió los atributos que posee un meteoro, los cuales son, una coordenada “x” y una coordenada “y”. Después, dentro de esta clase se generó la función update, la cual se encarga del movimiento de los meteoritos. Dentro de esta función se determinó un conjunto de condiciones, para que el movimiento de los meteoros fuera impredecible. Esto se realizó mediante el módulo random. En resumen, en esta parte se colocó la condición de que, si alguno de los meteoros colisionaba con algún borde de la pantalla de juego, cambiara su dirección tanto en x como en y de manera aleatoria, por lo que esto permite que el meteoro tenga una dirección impredecible. Este módulo random también se utilizó para cambiar la velocidad con la que se movían los meteoritos luego de colisionar con el borde de la pantalla. Igualmente, se determinó que, si el meteoro colisionaba con el jugador,  este se destruyera y le quitara una vida al jugador, además que con respecto al puntaje, el jugador perdiera una determinada cantidad de puntos dependiendo del nivel. Adjunto código del movimiento
 
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/4.png)
+
+
+
+
+
 
 
 FUNCIONAMIENTO DE LA PANTALLA PRINCIPAL Y DE LOS BOTONES
@@ -47,6 +58,11 @@ En el mismo while loop, se realizó el conteo de eventos, lo cual es esencial a 
 De la misma forma en como se realizó la pantalla inicio, también se realizó la pantalla complementaria y la de los puntajes, este último se va a explicar de manera más desarrollada.
 
 
+
+
+
+
+
 FUNCIONAMIENTO DE LOS PUNTAJES
 
 Los puntajes se recopilan siempre que el juego termine en un archivo de texto llamado records.txt. En este archivo de texto, se guarda “nombre del jugador:” y luego el puntaje en formato str al finalizar el juego de cualquier forma, por ejemplo (jose:160). Estos datos servirán para poder realizar su ordenamiento mediante la función Quicksort, programada en un archivo .py diferente al del juego. 
@@ -64,6 +80,11 @@ Con respecto a la pantalla de puntajes, esta se definió dentro de la clase Menu
 Archivo records.txt, en donde se guarda el nombre del jugador y su puntuación
  
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/10.png)
+
+
+
+
+
 
 
 
