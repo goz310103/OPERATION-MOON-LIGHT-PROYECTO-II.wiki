@@ -56,7 +56,10 @@ NIVELES
 
 
 
-•	Pantalla Nuevo Récord. En esta pantalla se muestra el puntaje con el cual el jugador logró un mejor puntaje con respecto a los siete anteriores mejores puntajes, además se le muestra al jugador la posición que obtuvo entre los mejores siete puntajes. Además, se le da al jugador la oportunidad, mediante el botón home, de volver a la pantalla principal para volver a jugar, o salir del juego por medio del botón “salir”.
+•	Pantalla Nuevo Récord. En esta pantalla se muestra el puntaje con el cual el jugador logró un mejor puntaje con respecto a los siete anteriores mejores puntajes, además se le muestra al jugador la posición que obtuvo entre los mejores siete puntajes.Además, se le da al jugador la oportunidad, mediante el botón home, de volver a la pantalla principal para volver a jugar, o salir del juego por medio del botón “salir”.
+
+
+
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/R6.png)
 
 
