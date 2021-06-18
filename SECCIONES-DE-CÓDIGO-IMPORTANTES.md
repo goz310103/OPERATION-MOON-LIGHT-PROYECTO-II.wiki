@@ -54,31 +54,25 @@ Para la determinación de un nuevo récord, e informar al jugador si este consig
 Si el puntaje del jugador es mayor a uno de los 7 mejores puntajes, se pasa a la pantalla nuevo_record, en la cual se muestra al jugador el puntaje obtenido y la posición, la cual se obtiene sumando una posición cada vez que el jugador no supere uno de los mejores puntajes. Adjunto las imágenes de los códigos
 ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/8.1.png)  
 
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/8.2.png)
+
 
 Con respecto a la pantalla de puntajes, esta se definió dentro de la clase Menus. Aquí se tomó la lista ordenada creada por el algoritmo Quicksort, y después con la función dibujar_texto, se procedió a colocar los siete resultados más altos obtenidos por el o los jugadores, tomando los primeros siete valores de la lista creada por medio del algoritmo Quicksort. Igualmente, se creó el botón home para que desde ese lugar se pudiera volver a la pantalla principal. Adjunto imagen del código
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/9.png)
 
 
 Archivo records.txt, en donde se guarda el nombre del jugador y su puntuación
  
-
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/10.png)
 
 
 
 IMPLEMENTACIÓN DEL ALGORITMO QUICKSORT EN EL JUEGO
 Primeramente, se definió una función llamada Quick_sort, la cual recibe una lista(desordenada) la cual se crea a partir del archivo de texto llamado records.txt. Al ser una lista con sus elementos en formato string, primero la función separa los nombres de los jugadores de sus puntajes para luego realizar el reordenamiento y conforme va ordenando los puntajes, los une al nombre de su respectivo jugador, y retorna a la función dos listas, una con los puntajes menores al pivote y otra con los puntajes menores al pivote. Esto se hace hasta que la lista quede completamente ordenada. 
- 
-Además, se creó otra función recursiva llamada quick_sort_record, la cual recibe una lista desordenada la cual también se crea a partir del archivo de texto records.txt, pero esta solamente toma el valor de los puntajes para luego ordenarlos y utilizar esta lista creada con la función para determinar si el puntaje del jugador es mayor a alguno de los siete mejores puntajes. 
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/11.png) 
 
+Además, se creó otra función recursiva llamada quick_sort_record, la cual recibe una lista desordenada la cual también se crea a partir del archivo de texto records.txt, pero esta solamente toma el valor de los puntajes para luego ordenarlos y utilizar esta lista creada con la función para determinar si el puntaje del jugador es mayor a alguno de los siete mejores puntajes. 
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/12.png)
 
 
 
