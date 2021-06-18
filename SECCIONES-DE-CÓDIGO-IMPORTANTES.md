@@ -41,14 +41,18 @@ Para poder crear la pantalla principal, la pantalla de mejores puntajes y la pan
 
 
 En el mismo while loop, se realizó el conteo de eventos, lo cual es esencial a la hora de trabajar con pygame. Este conteo de eventos se realizó con un ciclo for, y estos eventos son, por ejemplo, cuando se aprieta x botón pasa x cosa, etc. Adjunto imagen
- 
+ ![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/7.png)
+
 
 De la misma forma en como se realizó la pantalla inicio, también se realizó la pantalla complementaria y la de los puntajes, este último se va a explicar de manera más desarrollada.
+
+
 FUNCIONAMIENTO DE LOS PUNTAJES
+
 Los puntajes se recopilan siempre que el juego termine en un archivo de texto llamado records.txt. En este archivo de texto, se guarda “nombre del jugador:” y luego el puntaje en formato str al finalizar el juego de cualquier forma, por ejemplo (jose:160). Estos datos servirán para poder realizar su ordenamiento mediante la función Quicksort, programada en un archivo .py diferente al del juego. 
 Para la determinación de un nuevo récord, e informar al jugador si este consiguió uno de los mejores 7 puntajes, se definió una pantalla llamada nuevo_record. Para llamar a esta pantalla, primero se define que al finalizar el juego se guarda el puntaje del jugador, se ejecute la función quick_sort_record y se evalúe si este es mayor a 1 de los 7 mayores puntajes retornados por el Quicksort.
 Si el puntaje del jugador es mayor a uno de los 7 mejores puntajes, se pasa a la pantalla nuevo_record, en la cual se muestra al jugador el puntaje obtenido y la posición, la cual se obtiene sumando una posición cada vez que el jugador no supere uno de los mejores puntajes. Adjunto las imágenes de los códigos
-  
+![](https://github.com/goz310103/OPERATION-MOON-LIGHT-PROYECTO-II/blob/main/wiki_images/8.1.png)  
 
 
 Con respecto a la pantalla de puntajes, esta se definió dentro de la clase Menus. Aquí se tomó la lista ordenada creada por el algoritmo Quicksort, y después con la función dibujar_texto, se procedió a colocar los siete resultados más altos obtenidos por el o los jugadores, tomando los primeros siete valores de la lista creada por medio del algoritmo Quicksort. Igualmente, se creó el botón home para que desde ese lugar se pudiera volver a la pantalla principal. Adjunto imagen del código
